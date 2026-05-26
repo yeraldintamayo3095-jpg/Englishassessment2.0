@@ -1,0 +1,189 @@
+const secureStore = {
+  get(key, fallback = null) {
+    try {
+      const raw = sessionStorage.getItem(key);
+
+      if (!raw) return fallback;
+
+      return JSON.parse(raw);
+
+    } catch (err) {
+      console.error("Storage read error:", err);
+      return fallback;
+    }
+  },
+
+  set(key, value) {
+    try {
+      sessionStorage.setItem(
+        key,
+        JSON.stringify(value)
+      );
+    } catch (err) {
+      console.error("Storage write error:", err);
+    }
+  },
+
+  remove(key) {
+    try {
+      sessionStorage.removeItem(key);
+    } catch (err) {
+      console.error("Storage remove error:", err);
+    }
+  }
+};
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Gracias por descargar desde www.zdescargas.org
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Gracias por descargar desde www.zdescargas.org
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Gracias por descargar desde www.zdescargas.org
